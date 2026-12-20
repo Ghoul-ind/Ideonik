@@ -24,3 +24,5 @@ A website where u can find ideas for ur project to make.
 #Update
 -Added home page for the website!
 -Made new page with software and hardware ideas!
+-Added  ideas to the website!
+
