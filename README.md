@@ -33,10 +33,10 @@ A website where u can find ideas for ur project to make.
 <img width="1896" height="963" alt="Screenshot 2026-12-20 223518" src="https://github.com/user-attachments/assets/181439b9-3e53-48f6-81ca-f8cff9d195c0" />
 
 
-#Update
--Added home page for the website!
--Made new page with software and hardware ideas!
--Added  ideas to the website!
+# Update
+- Added home page for the website!
+- Made new page with software and hardware ideas!
+- Added  ideas to the website!
 - more updates wil lcome soon.
 
   Thank you.
