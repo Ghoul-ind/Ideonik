@@ -1,0 +1,120 @@
+
+* {
+    font-family: 'Arial', Courier, monospace;
+}
+body {
+    margin: 0px;
+    background-color: rgb(239, 128, 2);
+}
+    .navtitle {
+        font-size: 30px;
+        transform: translateY(-30px);
+        font-family: 'Bebas Neue', Courier, monospace;
+    }
+    
+    .navbarsection {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between; 
+        padding: 30px;
+    }
+    .nav-link {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-evenly;
+
+    }
+    
+    .githublink {
+        margin: 1px;
+        background-color: black;
+        font-size: 20px;
+        text-decoration: none;
+        color: white;
+        padding: 10px;
+        border: solid black;
+        border-radius: 40px;
+        transform: translateY(-40px);
+    }
+    
+    .howtousebtn {
+        text-decoration: none;
+        color:   black;
+        opacity: 0.6;
+        font-size: 20px;
+        transform: translateX(-250px);
+        height: 100px;
+    }
+    .howtousebtn:hover {
+        
+
+        border-radius: 20px;
+        border-width: 40px;
+    }
+    .navbarsection {
+        height: 10px;
+    }
+    .abouttitle {
+        font-size: 90px;
+        font-family: 'Instrument Sans', Courier, monospace;
+        color: rgb(255, 255, 255);
+        transform: translateX(150px);
+    }
+    .forurnextprojecttitle {
+        font-size: 70px;
+        color: rgb(0, 0, 0);
+        text-decoration: underline; 
+        font-family: 'Cedarville Cursive', Courier, monospace;
+        transform: translateY(-190px);
+        margin: 130px;
+    }
+    .exploreidealink {
+        display: flex;
+        justify-content: center;
+        background: goldenrod;
+        width: 150px;
+        height: 50px;
+        text-align: center;
+        align-items: center;
+        font-size: 24px;
+        text-decoration: none;
+        border-radius: 25px;
+        transform: translateY(-320px);
+        color: black;
+        font-family: 'Instrument sans', Courier, monospace;
+        padding: 5px;
+        margin: 110px;
+        border: solid black;
+        
+    }
+    .exploreidealink2 {
+        text-decoration: none;color: black;
+    }
+    .exploreidealink:hover {
+        box-shadow:  black 5px 5px;
+    }
+    .whatisideonikbox {
+        width: 800px;
+        height: 350px;
+        background-color: rgb(135, 80, 22);
+        margin: 300px;
+        transform: translateY(-500px);
+        border-radius: 20px;
+       
+        
+    }
+    .whatisideonikbox:hover {
+        scale: 1.1;
+    }
+    .whatisideonikq,.whyisituseful {
+        margin: 10px;
+        color: white;
+    }
+    .answerof1q {
+        color: lightgray;
+        margin: 10px;
+    }
+    html {
+        scroll-behavior: smooth;
+    }
