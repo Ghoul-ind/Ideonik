@@ -1,0 +1,114 @@
+* {
+    font-family: 'Instrument sans', Courier, monospace;
+}
+body {
+    margin: 0px;
+    background-color: rgb(192, 111, 19);
+}
+.softwaretitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    margin: 90px;
+}
+
+.hardwaretitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    transform: translateY(20px);
+    padding: 35px;    
+}
+.titles {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.upperhr {
+    transform: translateY(-860px);
+}
+.softwarefirst {
+    width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-840px);
+    margin: 90px;
+    border-radius: 20px;
+}
+.softwarefirsttitle,.softwaresecondtitle {
+    display: flex;
+    justify-content: center;
+} 
+.hardwarefirst {
+
+
+        width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-2040px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefirsttitle {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    
+}
+.softwaresecond {
+     width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-2840px);
+    margin: 90px;
+    border-radius: 20px;
+}
+
+.hardwaresecond {
+   
+        width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-5210px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarethird {
+     width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-6020px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefourth {
+     width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-6835px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefifth {
+      width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-7655px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.ideas {
+    margin-top: 800px;
+}
+.titleupper {
+    margin: 10px;
+}
+.githublink {
+    text-decoration: none;
+    background-color: black;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    
+    
+    
+}
