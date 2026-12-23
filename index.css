@@ -96,11 +96,12 @@ body {
     }
     .whatisideonikbox {
         width: 800px;
-        height: 350px;
-        background-color: rgb(135, 80, 22);
+        height: 250px;
+        background-color: rgb(255, 255, 255);
         margin: 300px;
         transform: translateY(-500px);
         border-radius: 20px;
+        color: black;
        
         
     }
@@ -109,10 +110,10 @@ body {
     }
     .whatisideonikq,.whyisituseful {
         margin: 10px;
-        color: white;
+        color: black;
     }
     .answerof1q {
-        color: lightgray;
+        color: rgb(56, 56, 56);
         margin: 10px;
     }
     html {
@@ -133,4 +134,125 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
+}
+.examplebox {
+    transform: translateY(-650px);
+    width: 1050px;
+    height: 950px;
+    margin: 230px;
+    background-color: white;
+    border-radius: 20px;
+}
+.exampletitle {
+    font-size: 60px;
+    text-align: center;
+    justify-content: center;
+}
+.progresscontainer {
+    width: 80%;
+    height: 30px;
+    background-color: #928b8b;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    margin: 70px;
+    justify-content: center;
+    transform: translateY(-40px);
+}
+.progresscontainer1 {
+    width: 80%;
+    height: 30px;
+    background-color: #928b8b;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    margin: 70px;
+    justify-content: center;
+    transform: translateY(-40px);
+}
+.progressbar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, rgb(0, 0, 0), black);
+    border-radius: 15px;
+    animation: fillprogress 10s infinite;
+}
+.progressbar1 {
+     height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, rgb(0, 0, 0), black);
+    border-radius: 15px;
+    animation: fillprogress1 10s infinite;
+}
+.withoutideonik {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+}
+.hour0 {
+    transform: translateY(100px);
+    color: darkorchid;
+    font-family: 'Instrument sans', Courier, monospace;
+}
+.hour5 {
+    display: flex;
+    justify-content: right;
+    transform: translateY(60px);
+    margin-right: 20px;
+    color: darkorchid;
+    
+}
+.timetofindideaforprojecttext{
+    display: flex;
+    justify-content: center;
+    transform: translateY(80px);
+    color: rgb(154, 122, 184);
+}
+.withideonik {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    font-size: 30px;
+}
+.minute5 {
+    transform: translateY(90px);
+    color: darkorchid;
+    font-family: 'Instrument sans', Courier, monospace;
+    font-size: 15px;
+}
+.minute45 {
+    display: flex;
+    justify-content: right;
+    transform: translateY(60px);
+    margin-right: 20px;
+    color: darkorchid;
+}
+.examplebtn {
+   text-decoration: none;
+        color:   black;
+        opacity: 0.6;
+        font-size: 20px;
+        max-width: 50px;
+        transform: translateX(-150px);
+        height: 100px;
+        
+}
+@keyframes fillprogress {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 80%;
+    }
+    
+}
+@keyframes fillprogress1 {
+    0% {
+        width: 0%;
+    }
+    100% {
+        width: 99%;
+    }
+    
 }
