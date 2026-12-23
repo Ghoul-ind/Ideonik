@@ -40,7 +40,7 @@ A website where u can find ideas for ur project to make.
 - more updates wil lcome soon.
 - Completey changed the ideas site layout.
 - Redesigned the layout!
-
+- Added new sections and buttons to the website!
 
 
   Thank you.
