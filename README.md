@@ -14,6 +14,9 @@ A website where u can find ideas for ur project to make.
 - Hardware
 - what is ideonik?
 - Example of ideonik
+- hardware
+- software
+- both
 # Details
 - It took me around 5 hours of work to make this project.
 - Every idea was written by me and i thought of these ideas.
