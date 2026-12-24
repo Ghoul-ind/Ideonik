@@ -51,7 +51,15 @@ A website where u can find ideas for ur project to make.
 - Added new sections and buttons to the website!
 <img width="1472" height="934" alt="Screenshot 2026-12-24 193407" src="https://github.com/user-attachments/assets/f678372d-eb5b-4167-8587-ea80c63935a0" />
 <img width="1885" height="135" alt="Screenshot 2026-12-24 193358" src="https://github.com/user-attachments/assets/e4ad89a1-8ab0-4078-bf26-22d09e9a5fd3" />
--  Added a new section called catergory if u are reviewer  it didnt updated the website so pls ignore!!
+-  Added a new section called catergory!
+
+<img width="1918" height="968" alt="Screenshot 2026-12-24 230357" src="https://github.com/user-attachments/assets/f0655905-d8b1-4155-85c9-7b090737bda5" />
+- Added new section called hardware
+<img width="1898" height="968" alt="Screenshot 2026-12-24 230410" src="https://github.com/user-attachments/assets/7fd2741f-5d55-48ef-9e6b-ab4d64756dcc" />
+- Added new section called software
+  <img width="1896" height="969" alt="Screenshot 2026-12-24 230416" src="https://github.com/user-attachments/assets/f539c577-823f-46f9-be1d-e178d1031623" />
+
+
 
   Thank you.
 
