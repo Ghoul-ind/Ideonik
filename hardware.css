@@ -1,0 +1,158 @@
+* {
+    font-family: 'Instrument sans', Courier, monospace;
+}
+body {
+    margin: 0px;
+    background-color: rgb(192, 111, 19);
+}
+.ideas {
+    height: 100px;
+}
+
+.backtohomebtn:hover {
+    box-shadow: black 25 , 10, 15;
+    font-size: 25px;
+}
+.hardwaretitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    transform: translateY(20px);
+    padding: 35px;
+}
+.titles {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.upperhr {
+    transform: translateY(-8080px);
+}
+
+
+.hardwarefirst {
+
+
+        width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-2040px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefirsttitle {
+    display: flex;
+    justify-content: center;
+    font-size: 25px;
+    
+}
+
+
+.hardwaresecond {
+   
+        width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-5210px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarethird {
+     width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-6020px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefourth {
+     width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-6835px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.hardwarefifth {
+      width: 500px;
+    height: 300px;
+    background-color: rgba(255, 227, 115, 0.298);
+    transform: translateY(-7655px);
+    margin: 900px;
+    border-radius: 20px;
+}
+.ideas {
+    margin-top: 800px;
+}
+.titleupper {
+    margin: 10px;
+}
+.githublink {
+    text-decoration: none;
+    background-color: black;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+    
+    
+    
+}
+.backtohomebtn {
+    margin: 20px;
+    background-color: rgb(42, 152, 82);
+    color: white;
+    text-decoration: dotted;
+    color: black;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+.ideas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    width: 90%;
+    max-width: 1100px;
+    height: auto;
+    margin: 40px auto;
+}
+
+.ideas > div {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    transform: none;
+    background: rgba(255, 227, 115, 0.3);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.hardwarefirsttitle {
+    display: block;
+    text-align: center;
+    font-size: 24px;
+}
+
+.ideas li {
+    margin-bottom: 12px;
+}
+
+.ideas h3,
+.ideas h4 {
+    margin: 10;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.hardwaretitle {
+    text-align: center;
+    transform: none;
+    padding: 20px;
+}
+
+@media (max-width: 700px) {
+    .ideas {
+        grid-template-columns: 1fr;
+    }
+}

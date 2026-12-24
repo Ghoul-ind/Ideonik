@@ -1,0 +1,171 @@
+body {
+    margin: 0;
+    background-color: rgba(255, 68, 0, 0.621);
+}
+*{
+    font-family: 'Instrument sans', Courier, monospace;
+}
+.selecttitle {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+    transform: translateY(-5px);
+}
+.softwarebox{
+    
+    
+    transform: translateY(-90px);
+    
+}
+.select {
+ transform: translateY(-290px);
+ height: 10px;
+ width: 10px;
+}
+.softwarebox {
+    margin: 90px;
+   
+    background-size: 500px;
+    border-radius: 20px;
+}
+.softwareboxtitle {
+    display: flex;
+    font-size: 30px;
+    color: white;
+    justify-content: center;
+    text-align: center;
+    margin: 10px;
+}
+
+.softwareselect-link {
+    width: 320px;
+    height: 450px;
+}
+img {
+    overflow: hidden;
+       border: 3px solid black;
+    border-radius: 15px;
+}
+img:hover {
+    scale: 1.2;
+    border: solid black 25px 10px 15px;
+}
+.softwaretitle {
+    transform: translateX(130px);
+}
+.select {
+    display: flex;
+    justify-content: space-around;
+}
+.bothbox {
+    margin: 50px;
+    transform: translateY(-45px);
+}
+.ideas {
+    height: 100px;
+}
+.softwaretitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    margin: 90px;
+}
+.backtohomebtn:hover {
+    box-shadow: black 25 , 10, 15;
+    font-size: 25px;
+}
+.hardwaretitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    transform: translateY(20px);
+    padding: 35px;
+}
+.titles {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.upperhr {
+    transform: translateY(-860px);
+}
+.githublink {
+    text-decoration: none;
+    background-color: black;
+    padding: 10px;
+    color: white;
+    border-radius: 20px;
+}
+.backtohomebtn {
+    margin: 20px;
+    background-color: rgb(42, 152, 82);
+    color: white;
+    text-decoration: dotted;
+    color: black;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 20px;
+}
+
+img {
+    scale: 0.8;
+}
+.bothtitle {
+    font-size: 50px;
+    font-family: 'Instrument sans', Courier, monospace;
+    margin: 70px;
+    tra
+}
+body > br {
+    display: none;
+}
+
+.select {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: min(1100px, 92%);
+    height: auto;
+    margin: 40px auto;
+    transform: none;
+    align-items: start;
+}
+
+.select .softwarebox,
+.select .hardwarebox,
+.select .bothbox {
+    margin: 0;
+    transform: none;
+    text-align: center;
+    min-width: 0;
+}
+
+.select h2 {
+    margin: 0 0 20px;
+    padding: 0;
+    transform: none;
+    font-size: 36px;
+}
+
+.select img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border: 3px solid black;
+    border-radius: 15px;
+    scale: 1;
+    transition: transform 0.2s ease;
+}
+
+.select img:hover {
+    transform: scale(1.03);
+    scale: 1;
+    border: 3px solid black;
+}
+
+@media (max-width: 700px) {
+    .select {
+        grid-template-columns: 1fr;
+    }
+}
